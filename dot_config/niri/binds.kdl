@@ -24,14 +24,22 @@ binds {
     // 最大化当前 column
     Mod+D { maximize-column; }
 
+    // 将当前窗口合并到左侧或右侧列
+    Mod+Alt+Left {consume-or-expel-window-left;}
+    Mod+Alt+Right {consume-or-expel-window-right;}
+
+    // 将当前窗口在列内向上或者向下移动
+    Mod+Alt+Up {move-window-up;}
+    Mod+Alt+Down {move-window-down;}
+
     // ========================================================
     // 二. 调整窗口大小
     // ========================================================
 
-    Ctrl+Mod+H { set-column-width "-5%"; }
-    Ctrl+Mod+L { set-column-width "+5%"; }
-    Ctrl+Mod+J { set-window-height "+5%"; }
-    Ctrl+Mod+K { set-window-height "-5%"; }
+    Ctrl+Mod+Left { set-column-width "-5%"; }
+    Ctrl+Mod+Right { set-column-width "+5%"; }
+    Ctrl+Mod+Down { set-window-height "+5%"; }
+    Ctrl+Mod+Up { set-window-height "-5%"; }
 
     // 调整 column 宽度
     Mod+Minus { set-column-width "-10%"; }
@@ -104,8 +112,8 @@ binds {
     // VS Code
     Mod+M { spawn "code-insiders"; }
 
-    // Zed
-    Mod+Z { spawn "zeditor"; }
+    // 
+    Mod+N { spawn "neovide"; }
 
     // ========================================================
     // 七. 系统面板

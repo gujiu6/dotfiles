@@ -13,7 +13,13 @@ return {
       -- 通过 ACP 使用 Codex，沿用现有的 Codex 工作流。
       provider = "codex",
       -- 图形启动时也能找到用户目录中的 Codex ACP 适配器。
-      acp_providers = { codex = { command = vim.fn.expand("~/.local/bin/codex-acp") } },
+      acp_providers = {
+        codex = {
+          command = vim.fn.expand("~/.local/bin/codex-acp"),
+          -- 桌面启动时也为 ACP 提供用户目录中的 Node.js。
+          env = { PATH = vim.fn.expand("~/.local/bin") .. ":" .. vim.env.PATH },
+        },
+      },
       providers = {
         -- 密钥从环境变量读取，本文件只记录变量名。
         deepseek = { model = "deepseek-flash", api_key_name = "DEEPSEEK_API_KEY" },

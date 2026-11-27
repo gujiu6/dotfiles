@@ -25,7 +25,11 @@ x-scheme-handler/clash-verge=clash-verge.desktop;clash-verge-handler.desktop;
 x-scheme-handler/http=userapp-Zen-SM13U3.desktop;zen.desktop;userapp-Zen-I1S2U3.desktop;zen-browser.desktop;
 x-scheme-handler/https=zen.desktop;userapp-Zen-SM13U3.desktop;userapp-Zen-I1S2U3.desktop;zen-browser.desktop;
 x-scheme-handler/moekoe=appimagekit_eadc1241af9580b608cbb5432b19519f-MoeKoe_Music.desktop;moekoemusic.desktop;
-image/jpeg=org.gnome.Loupe.desktop;
+image/jpeg=org.gnome.Loupe.desktop;swayimg.desktop;
+x-scheme-handler/mailto=userapp-Thunderbird-KLO7Y3.desktop;
+x-scheme-handler/mid=userapp-Thunderbird-KLO7Y3.desktop;
+message/rfc822=userapp-Thunderbird-KLO7Y3.desktop;
+x-scheme-handler/net.thunderbird=userapp-Thunderbird-IF18Y3.desktop;
 
 [Default Applications]
 application/csv=wps-office-prometheus.desktop
@@ -154,5 +158,9 @@ x-scheme-handler/https=google-chrome.desktop
 x-scheme-handler/moekoe=appimagekit_eadc1241af9580b608cbb5432b19519f-MoeKoe_Music.desktop
 x-scheme-handler/unknown=google-chrome.desktop
 zz-application/zz-winassoc-xls=wps-office-prometheus.desktop
-image/jpeg=org.gnome.Loupe.desktop
+image/jpeg=swayimg.desktop
 x-scheme-handler/zcode=zcode.desktop
+x-scheme-handler/mailto=userapp-Thunderbird-KLO7Y3.desktop
+x-scheme-handler/mid=userapp-Thunderbird-KLO7Y3.desktop
+message/rfc822=userapp-Thunderbird-KLO7Y3.desktop
+x-scheme-handler/net.thunderbird=userapp-Thunderbird-IF18Y3.desktop

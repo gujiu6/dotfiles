@@ -124,11 +124,11 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000001]
     box_height = 320.0
     box_width = 336.0
-    cx = 157.3907470703125
-    cy = 80.8045883178711
+    cx = 177.93386840820312
+    cy = 91.30721282958984
     output = "eDP-1"
-    placement_height = 1231.0
-    placement_width = 1969.0
+    placement_height = 1391.0
+    placement_width = 2226.0
     rotation = 0.0
     type = "clock"
 
@@ -142,11 +142,11 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000002]
     box_height = 0.0
     box_width = 0.0
-    cx = 984.4998779296875
-    cy = 615.5
+    cx = 1112.999755859375
+    cy = 695.4999389648438
     output = "eDP-1"
-    placement_height = 1231.0
-    placement_width = 1969.0
+    placement_height = 1391.0
+    placement_width = 2226.0
     rotation = 0.0
     type = "fancy_audio_visualizer"
 
@@ -158,11 +158,11 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000003]
     box_height = 0.0
     box_width = 0.0
-    cx = 423.2472839355469
-    cy = 87.2689437866211
+    cx = 478.4908447265625
+    cy = 98.61177825927734
     output = "eDP-1"
-    placement_height = 1231.0
-    placement_width = 1969.0
+    placement_height = 1391.0
+    placement_width = 2226.0
     rotation = 0.0
     type = "weather"
 
@@ -322,11 +322,11 @@ widget_order = [ "lockscreen-login-box@DP-2", "lockscreen-login-box@DP-1", "lock
     [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
     box_height = 196.0
     box_width = 810.0
-    cx = 985.07666015625
-    cy = 1021.0263671875
+    cx = 1113.65185546875
+    cy = 1153.73486328125
     output = "eDP-1"
-    placement_height = 1231.0
-    placement_width = 1969.0
+    placement_height = 1391.0
+    placement_width = 2226.0
     rotation = 0.0
     type = "login_box"
 
@@ -400,25 +400,25 @@ telemetry_enabled = true
 [theme]
 builtin = "Noctalia"
 community_palette = "Catppuccin Macchiato Pink"
-mode = "auto"
-source = "builtin"
-wallpaper_scheme = "m3-content"
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-tonal-spot"
 
 [wallpaper]
 directory = "/home/gujiu/Wallpapers/Pic"
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/gujiu/Wallpapers/Pic/v1.jpg"
+    path = "/home/gujiu/Wallpapers/Pic/v5.jpg"
 
     [wallpaper.last]
-    path = "/home/gujiu/Wallpapers/Pic/v1.jpg"
+    path = "/home/gujiu/Wallpapers/Pic/v5.jpg"
 
     [wallpaper.monitors.DP-1]
     path = "/home/gujiu/Wallpapers/Pic/v3.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/gujiu/Wallpapers/Pic/v1.jpg"
+    path = "/home/gujiu/Wallpapers/Pic/v5.jpg"
 
 [widget.audio_visualizer]
 bands = 128
