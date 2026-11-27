@@ -1,0 +1,15 @@
+volume=70.000000
+contrast=5.000000
+autofit=60%x0
+secondary-sub-pos=0.000000
+brightness=0.000000
+osd-font-size=14.000000
+sub-pos=100.000000
+sub-scale=1.000000
+video-sync=audio
+osd-align-x=right
+osd-level=1
+saturation=3.000000
+icc-profile-auto=no
+gamma=0.000000
+hue=0.000000
