@@ -3,7 +3,7 @@ return {
   { "Mofiqul/dracula.nvim" },
   {
     "LazyVim/LazyVim",
-    -- 终端 Neovim 和 Neovide 共用同一个默认配色主题。
+    -- 设置 Neovim 的默认配色主题。
     opts = { colorscheme = "dracula" },
   },
 }

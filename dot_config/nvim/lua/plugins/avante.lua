@@ -32,7 +32,7 @@ return {
       windows = { width = 25 },
     },
     config = function(_, opts)
-      -- 从桌面启动的 Neovide 可能没有继承 Fish 导出的变量。
+      -- 从桌面启动时，尝试从 Fish 获取尚未继承的环境变量。
       if not vim.env.DEEPSEEK_API_KEY or vim.env.DEEPSEEK_API_KEY == "" then
         local result = vim.system({ "/bin/fish", "-lc", 'printenv DEEPSEEK_API_KEY' }, { text = true }):wait(2000)
         if result.code == 0 then

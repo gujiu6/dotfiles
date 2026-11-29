@@ -22,3 +22,16 @@ for _, key in ipairs({ "<C-/>", "<C-_>" }) do
   vim.keymap.set("n", key, "gcc", { remap = true, desc = "切换当前行注释" })
   vim.keymap.set("x", key, "gc", { remap = true, desc = "切换选区注释" })
 end
+
+-- 在可视模式（含 Shift+V 行选择）下用 Tab 缩进、Shift+Tab 反缩进。
+-- 缩进后执行 gv 重新选中刚才的行，这样可以连续按 Tab 多次加深缩进。
+vim.keymap.set("x", "<Tab>", ">gv", { desc = "缩进选中的行" })
+vim.keymap.set("x", "<S-Tab>", "<gv", { desc = "取消选中行的缩进" })
+
+-- 仅在普通模式绑定撤销和重做，保留插入模式下 Ctrl+Y 的补全确认功能。
+vim.keymap.set("n", "<C-z>", "u", { desc = "撤销" })
+vim.keymap.set("n", "<C-y>", "<C-r>", { desc = "重做" })
+
+-- 复用 LazyVim 的 Alt+K/J 移行：插入模式移动当前行，可视模式移动选中行并保留选区。
+vim.keymap.set({ "n", "i", "x" }, "<A-Up>", "<A-k>", { remap = true, desc = "向上移动行" })
+vim.keymap.set({ "n", "i", "x" }, "<A-Down>", "<A-j>", { remap = true, desc = "向下移动行" })

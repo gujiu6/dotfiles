@@ -355,10 +355,11 @@ enabled = true
 panel_placement = "floating"
 
 [plugin_settings."noctalia/mpvpaper"]
+auto_pause = "off"
 cpu_quota = 1600
 cpu_weight = 10000
-mute = false
 nice = 19
+picker_layer = "top"
 picker_open_near_click = true
 picker_placement = "floating"
 video_directory = "/home/gujiu/Wallpapers/Vedeo"
@@ -373,7 +374,7 @@ manager_open_near_click = true
 manager_placement = "floating"
 
 [plugins]
-enabled = [ "noctalia/timer", "noctalia/mpvpaper", "noctalia/wallhaven", "dotnetrob/cat" ]
+enabled = [ "noctalia/timer", "noctalia/wallhaven", "dotnetrob/cat" ]
 
 [shell]
 avatar_path = "/home/gujiu/Wallpapers/Head/v1.jpg"
@@ -400,7 +401,6 @@ telemetry_enabled = true
 [theme]
 builtin = "Noctalia"
 community_palette = "Catppuccin Macchiato Pink"
-mode = "dark"
 source = "wallpaper"
 wallpaper_scheme = "m3-tonal-spot"
 
@@ -409,16 +409,16 @@ directory = "/home/gujiu/Wallpapers/Pic"
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/gujiu/Wallpapers/Pic/v5.jpg"
+    path = "/home/gujiu/Wallpapers/Pic/v1.jpg"
 
     [wallpaper.last]
-    path = "/home/gujiu/Wallpapers/Pic/v5.jpg"
+    path = "/home/gujiu/Wallpapers/Pic/v1.jpg"
 
     [wallpaper.monitors.DP-1]
     path = "/home/gujiu/Wallpapers/Pic/v3.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/gujiu/Wallpapers/Pic/v5.jpg"
+    path = "/home/gujiu/Wallpapers/Pic/v1.jpg"
 
 [widget.audio_visualizer]
 bands = 128

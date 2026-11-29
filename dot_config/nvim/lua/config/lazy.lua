@@ -3,8 +3,6 @@ require("lazy").setup({
   spec = {
     { "LazyVim/LazyVim", import = "lazyvim.plugins" },
     { import = "plugins" },
-    -- 读取按语言拆分的语法高亮和语言服务器配置。
-    { import = "plugins.languages" },
   },
   defaults = {
     -- 自定义插件默认在启动时加载。LazyVim 的内置插件各自声明加载时机。
