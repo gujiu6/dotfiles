@@ -19,3 +19,8 @@ include "rules.kdl"
 include "input__custom__.kdl"
 // 9.自定义效果配置
 include "effects.kdl"
+
+layer-rule {
+    match namespace="^wallpaper-overview$"
+    place-within-backdrop true
+}

@@ -1,0 +1,286 @@
+{
+  "general": {
+    "language": "zh",
+    "avatarPath": "/home/gujiu/Wallpapers/Head/v1.jpg",
+    "muteSfx": false,
+    "weatherInterval": 15,
+    "weatherUnit": "metric",
+    "dailyPing": false,
+    "location": {
+      "ip": "183.215.178.88",
+      "latitude": 28.1142,
+      "longitude": 112.983,
+      "city": "Qingyuan",
+      "region": "Hunan",
+      "region_code": "HN",
+      "country_name": "China",
+      "country_code": "CN",
+      "postal": "",
+      "timezone": "Asia/Shanghai",
+      "utc_offset": null,
+      "currency": "CNY",
+      "languages": null,
+      "asn": "AS56047 China Mobile communications corporation",
+      "org": "China Mobile Communications Group Co., Ltd",
+      "source": "ip-api.com",
+      "updated_at": 1796136783
+    },
+    "sfxVolume": 0,
+    "screenshotCaptureOnRelease": false,
+    "quickactions": true
+  },
+  "syspanel": {
+    "clipExpandProgress": 0,
+    "clipExpanded": false,
+    "clipState": 1
+  },
+  "bar": {
+    "position": "top",
+    "width": 100,
+    "opacity": 85,
+    "style": "modular",
+    "time": {
+      "format": "HH:mm:ss"
+    },
+    "autohide": false,
+    "autohideTimeout": 1000,
+    "modules": {
+      "left": [
+        [
+          "focus",
+          "workspaces"
+        ],
+        [
+          "media",
+          "vis"
+        ]
+      ],
+      "center": [
+        [
+          "sysmon",
+          "timedate",
+          "info",
+          "weather"
+        ]
+      ],
+      "right": [
+        "tray",
+        [
+          "kb",
+          "wifi",
+          "bt",
+          "vol",
+          "bat",
+          "left"
+        ]
+      ]
+    },
+    "distinctPills": false,
+    "groupColors": {
+      "g_timedate": "#cba6f7",
+      "g_kb": "#f5c2e7",
+      "g_media": "#bd93f9",
+      "g_workspaces": "#ff79c6"
+    },
+    "timeStyle": "classic",
+    "visBarCount": 16,
+    "visContinuous": false,
+    "menuStyle": "button",
+    "workspacesStyle": "pacman",
+    "mediaStyle": "ambient",
+    "trayStyle": "default",
+    "weatherStyle": "default",
+    "sysmonStyle": "wave",
+    "kbStyle": "button",
+    "wifiStyle": "button",
+    "btStyle": "button",
+    "volStyle": "button",
+    "batStyle": "classic",
+    "workspacesAccent": "mauve",
+    "workspaceCount": 4,
+    "hideEmptyWorkspaces": true,
+    "sysmonStats": [
+      "cpu",
+      "ram",
+      "temp",
+      "disk"
+    ],
+    "mediaInfoMode": "duration",
+    "mediaWidth": 146,
+    "mediaHideWhenIdle": false
+  },
+  "theme": {
+    "fontFamily": "JetBrainsMonoNL Nerd Font Mono",
+    "borderRadius": 48,
+    "activePreset": "Macchiato",
+    "matugen": false,
+    "colors": {
+      "base": "#24273a",
+      "blue": "#8aadf4",
+      "crust": "#181926",
+      "green": "#a6da95",
+      "mantle": "#1e2030",
+      "maroon": "#ee99a0",
+      "mauve": "#c6a0f6",
+      "overlay0": "#6e738d",
+      "overlay1": "#8087a2",
+      "overlay2": "#939ab7",
+      "peach": "#f5a97f",
+      "pink": "#f5bde6",
+      "red": "#ed8796",
+      "sapphire": "#7dc4e4",
+      "subtext0": "#a5adcb",
+      "subtext1": "#b8c0e0",
+      "surface0": "#363a4f",
+      "surface1": "#494d64",
+      "surface2": "#5b6078",
+      "teal": "#8bd5ca",
+      "text": "#cad3f5",
+      "yellow": "#eed49f"
+    },
+    "christmasDecorations": false,
+    "blurBackground": true,
+    "blurStyle": "blur",
+    "mode": "dark"
+  },
+  "idle": {
+    "enabled": true,
+    "actions": {
+      "dim": {
+        "id": "dim",
+        "timeout": 150,
+        "enabled": true,
+        "respectInhibitors": true,
+        "mprisInhibit": true,
+        "command": "",
+        "resumeCommand": "",
+        "isCustom": false
+      },
+      "dpms": {
+        "id": "dpms",
+        "timeout": 450,
+        "enabled": true,
+        "respectInhibitors": true,
+        "mprisInhibit": true,
+        "command": "",
+        "resumeCommand": "",
+        "isCustom": false
+      },
+      "lock": {
+        "id": "lock",
+        "timeout": 300,
+        "enabled": true,
+        "respectInhibitors": true,
+        "mprisInhibit": true,
+        "command": "",
+        "resumeCommand": "",
+        "isCustom": false
+      },
+      "suspend": {
+        "id": "suspend",
+        "timeout": 600,
+        "enabled": true,
+        "respectInhibitors": true,
+        "mprisInhibit": true,
+        "command": "",
+        "resumeCommand": "",
+        "isCustom": false
+      }
+    },
+    "manualInhibit": false
+  },
+  "notifications": {
+    "dnd": true,
+    "position": "top right",
+    "sound": true,
+    "soundFile": "/usr/share/serpantinum/src/assets/sounds/notifications/Botanica.wav"
+  },
+  "display": {
+    "monitors": {
+      "eDP-1": {
+        "enabled": false,
+        "scale": 1
+      }
+    }
+  },
+  "wallpaperDir": "/home/gujiu/Wallpapers/Pic",
+  "osd": {
+    "horizontalPosition": 50,
+    "verticalPosition": 90,
+    "orientation": "horizontal",
+    "showCapsLock": true,
+    "showNumLock": true,
+    "showAirplane": true,
+    "attachToBar": true,
+    "showKeyboardLayout": true
+  },
+  "dock": {
+    "enabled": true,
+    "position": "bottom",
+    "onTop": true,
+    "elementSize": 48,
+    "floating": true,
+    "opacity": 100,
+    "exclusive": false,
+    "autohide": true,
+    "smartAutohide": true,
+    "autohideTimeout": 1000,
+    "editing": false,
+    "apps": [
+      {
+        "name": "Clash Verge",
+        "comment": "Clash Verge Rev",
+        "desktop_id": "Clash Verge",
+        "icon": "clash-verge"
+      },
+      {
+        "name": "微信",
+        "comment": "微信桌面版",
+        "desktop_id": "wechat",
+        "icon": "/usr/share/icons/hicolor/512x512/apps/wechat.png"
+      },
+      {
+        "name": "QQ（Wayland修复版）",
+        "comment": "修复了 Wayland 下屏幕共享、共享电脑声音和剪贴板的 QQ",
+        "desktop_id": "linuxqq-wayland-fix",
+        "icon": "qq"
+      },
+      {
+        "name": "Obsidian",
+        "comment": "Obsidian",
+        "desktop_id": "obsidian",
+        "icon": "obsidian"
+      },
+      {
+        "name": "WPS Office",
+        "comment": "使用 WPS Office进行办公",
+        "desktop_id": "wps-office-prometheus",
+        "icon": "wps-office2023-kprometheus"
+      }
+    ],
+    "overrideBoundsCorrection": false,
+    "enableScrolling": false,
+    "visibleElements": 7,
+    "hoverScale": 160,
+    "cascadeScale": true,
+    "focusRunning": true,
+    "showRunningIndicators": true,
+    "showRunningApps": true,
+    "runningScope": "auto"
+  },
+  "launcher": {
+    "position": "center",
+    "width": 400,
+    "itemCount": 6,
+    "terminalCommand": "ghostty -e",
+    "smartRanking": true
+  },
+  "widgets": {
+    "showDistances": true
+  },
+  "wallpaperPicker": {
+    "style": "gallery"
+  },
+  "wallpaperSearchProvider": "ddg"
+}
+

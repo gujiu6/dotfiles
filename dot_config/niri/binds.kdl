@@ -118,24 +118,26 @@ binds {
     // 七. 系统面板
     // ========================================================
 
-    // 搜索
-    Mod+R { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
+    // 应用启动器
+    Mod+R { spawn "serpantinum" "msg" "toggle" "launcher"; }
 
-    // 关机等
-    Mod+X { spawn "noctalia" "msg" "panel-toggle" "session"; }
+    // 系统控制与电源菜单
+    Mod+X { spawn "serpantinum" "msg" "toggle" "system"; }
 
     // 锁屏
-    Mod+L { spawn "noctalia" "msg" "session" "lock"; }
+    Mod+L { spawn "serpantinum" "lock"; }
 
     // 文件管理器
     Mod+E { spawn "nautilus"; }
 
     // 设置
-    Mod+I { spawn "noctalia" "msg" "settings-toggle"; }
+    Mod+I { spawn "serpantinum" "settings" "toggle"; }
 
     // 剪贴板
-    Mod+V { spawn "noctalia" "msg" "panel-toggle" "clipboard"; }
+    Mod+V { spawn "serpantinum" "msg" "toggle" "clipboard"; }
 
+    // 壁纸选择
+    Mod+N { spawn "serpantinum" "msg" "toggle" "wallpaper"; }
     // 快捷键覆盖层
     Mod+Slash { show-hotkey-overlay; }
 

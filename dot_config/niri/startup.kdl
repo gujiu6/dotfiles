@@ -1,2 +1,17 @@
-spawn-at-startup "~/.config/niri/scripts/start-noctalia.sh"
+// 桌面 Shell
+spawn-at-startup "serpantinumd" "start"
+
+// 内外屏自动切换
+spawn-at-startup "kanshi"
+
+// 中文输入法
 spawn-at-startup "sh" "-c" "command -v fcitx5 >/dev/null 2>&1 && exec fcitx5 -d"
+
+// 文本剪贴板历史
+spawn-at-startup "wl-paste" "--type" "text" "--watch" "cliphist" "store"
+
+// 图片剪贴板历史
+spawn-at-startup "wl-paste" "--type" "image" "--watch" "cliphist" "store"
+
+// 电源模式与刷新率、亮度联动
+spawn-at-startup "sh" "-c" "exec ~/.config/niri/scripts/power-refresh.sh --watch"
