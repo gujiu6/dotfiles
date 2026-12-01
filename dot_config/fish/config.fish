@@ -33,9 +33,11 @@ zoxide init fish | source
 # 设置 starship
 starship init fish | source
 
-# 设置 SSH 密钥
+# SSH 密钥管理，兼容 Herdr
 if status is-interactive
-    keychain --eval --quiet id_ed25519 | source
+    if not set -q SSH_AUTH_SOCK; or not test -S "$SSH_AUTH_SOCK"
+        keychain --eval --quiet id_ed25519 | source
+    end
 end
 
 # ---- pi-memory / qmd（中文检索）----

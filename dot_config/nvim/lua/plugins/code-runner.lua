@@ -9,9 +9,9 @@ return {
       {
         "<leader>r",
         function()
-          -- 快捷键只运行有文件名的 Python 或 C++ 源文件。
-          if vim.bo.buftype ~= "" or (vim.bo.filetype ~= "python" and vim.bo.filetype ~= "cpp") then
-            vim.notify("请在 Python 或 C++ 源文件中使用此快捷键", vim.log.levels.WARN)
+          -- 仅运行已配置的普通源文件。
+          if vim.bo.buftype ~= "" or not vim.tbl_contains({ "python", "cpp", "rust", "lua" }, vim.bo.filetype) then
+            vim.notify("请在 Python、C++、Rust 或 Lua 源文件中使用此快捷键", vim.log.levels.WARN)
             return
           end
           if vim.api.nvim_buf_get_name(0) == "" then
@@ -32,6 +32,17 @@ return {
       filetype = {
         -- 切换到源文件目录，再用 Python 3 运行当前脚本。
         python = ("cd $dir && %s ./$fileName"):format(runner.python),
+        lua = "cd $dir && lua ./$fileName",
+        rust = function()
+          -- Cargo 项目交给 Cargo；独立文件编译到 .Output 后运行。
+          if vim.fs.root(0, "Cargo.toml") then
+            return "cd $dir && cargo run"
+          end
+          local out = runner.cpp.output_dir .. "/$fileNameWithoutExt"
+          return "cd $dir && mkdir -p " .. runner.cpp.output_dir
+            .. " && rustc --edition=2024 --crate-name runner ./$fileName -o " .. out
+            .. " && ./" .. out
+        end,
         -- 用 C++23 编译单个源文件，把可执行文件放进同目录的 .Output，再运行。
         cpp = ("cd $dir && mkdir -p %s && %s ./$fileName %s -o %s/$fileNameWithoutExt && ./%s/$fileNameWithoutExt"):format(
           runner.cpp.output_dir,
